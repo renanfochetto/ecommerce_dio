@@ -2,10 +2,11 @@
 
 Projeto do desafio "Refinando um Projeto Conceitual de Banco de Dados – E-COMMERCE", da DIO, a partir das aulas da professora Juliana Mascarenhas. O modelo cobre a venda de produtos em uma plataforma online, da conta do cliente até a entrega.
 
-[![Diagrama do modelo de e-commerce, com 17 tabelas](modelo-ecommerce.png)](modelo-ecommerce.pdf)
+[![Diagrama do modelo de e-commerce, com 17 tabelas](modelo-ecommerce.png)](modelo-ecommerce.png)
 
-- **[Diagrama em PDF](modelo-ecommerce.pdf)**: tabelas, tipos, chaves e cardinalidades
-- **[schema.sql](schema.sql)**: script de criação para MySQL
+Clique na imagem para ampliar o diagrama, com tabelas, tipos, chaves e cardinalidades.
+
+O script de criação para MySQL está em **[schema.sql](schema.sql)**.
 
 ## Cenário
 
